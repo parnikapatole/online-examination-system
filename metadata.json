@@ -1,0 +1,6 @@
+{
+  "name": "Online Examination Portal",
+  "description": "A high-fidelity online examination portal featuring interactive quiz testing, results analysis, a timer, user authentication roles, leaderboards, and an administrative panel for managing exams and questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
